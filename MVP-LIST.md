@@ -31,3 +31,6 @@
 * Users should be able to add an image to either their business or a business they have visited.
 * Users should be able to remove their images from a business.
 
+Business Images on AWS: The project utilizes AWS to host images of businesses, such as storefronts and products. This allows for easy upload, retrieval, and management of images associated with business listings.
+
+Interactive Maps with Google Maps API: The application includes interactive maps for each business listing, giving users the ability to quickly find business locations, get directions, and explore nearby areas.
